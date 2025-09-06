@@ -1,0 +1,98 @@
+body {
+  font-size: 20px;
+  font-family: Arial, sans-serif;
+  line-height: 1.5;
+  margin:0; padding:0;
+  background-color: #f0f4f8; /* very light blue */
+  color: #333;
+}
+
+header {
+  background-color: #0d47a1; /* biru tua */
+  color: #fff;
+  padding: 15px;
+  text-align: center;
+}
+
+.logo {
+  width:80px;
+  height:auto;
+  margin-right:10px;
+}
+
+nav a {
+  margin-right:10px;
+  text-decoration:none;
+  font-weight:bold;
+  color:#ffd600; /* kuning */
+}
+
+main {padding:20px;}
+
+.form-card, .thanks-card, .kandidat {
+  max-width:500px;
+  margin:20px auto;
+  padding:20px;
+  border-radius:10px;
+  background-color:#fff;
+  text-align:center;
+  box-shadow:0 4px 6px rgba(0,0,0,0.1);
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 15px;
+}
+
+input[type="text"] {
+  padding: 10px;
+  border:1px solid #ccc;
+  border-radius:5px;
+  font-size:18px;
+}
+
+button {
+  padding:10px;
+  font-size:18px;
+  font-weight:bold;
+  background-color:#ffd600; /* kuning */
+  color:#0d47a1; /* biru tua */
+  border:none;
+  border-radius:5px;
+  cursor:pointer;
+}
+
+button:hover:not(:disabled) {
+  background-color:#ffc107;
+}
+
+button:disabled {
+  background-color:#ccc;
+  cursor:not-allowed;
+}
+
+.kandidat img {
+  width:150px;
+  height:150px;
+  border-radius:50%;
+  object-fit:cover;
+  margin-bottom:10px;
+}
+
+table {width:100%; border-collapse:collapse; margin-top:10px;}
+table, th, td {border:1px solid #333;}
+th, td {padding:5px; text-align:center;}
+
+#loginMsg, #adminLoginMsg {
+  margin-top:10px;
+  font-weight:bold;
+}
+
+@media screen and (max-width:600px){
+  body {font-size:18px;}
+  h1 {font-size:1.8em;}
+  h2 {font-size:1.5em;}
+  h3 {font-size:1.3em;}
+  table {font-size:0.9em;}
+}
